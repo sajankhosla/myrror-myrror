@@ -31,13 +31,16 @@ export default function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <motion.button
+            <motion.a
+              href="https://apps.apple.com/gb/app/myrror-myrror/id6742346715"
+              target="_blank"
+              rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="bg-white/90 backdrop-blur-sm text-purple-600 px-8 py-3 rounded-md text-lg font-medium hover:bg-white transition-colors duration-200 shadow-lg"
             >
               Download Now
-            </motion.button>
+            </motion.a>
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -71,17 +74,24 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* App Store Badges */}
-      <div className="absolute bottom-0 left-0 right-0 bg-white/10 backdrop-blur-md py-4 z-20">
+      {/* App Store Badge */}
+      <div className="absolute bottom-0 left-0 right-0 bg-white/10 backdrop-blur-md py-6 z-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-white text-center mb-4 text-sm drop-shadow-md">Available on all platforms:</p>
-          <div className="flex justify-center items-center space-x-8 opacity-90">
-            <div className="w-32 h-10 bg-purple-600/30 backdrop-blur-sm rounded flex items-center justify-center text-white shadow-lg">
-              App Store
-            </div>
-            <div className="w-32 h-10 bg-purple-600/30 backdrop-blur-sm rounded flex items-center justify-center text-white shadow-lg">
-              Google Play
-            </div>
+          <div className="flex justify-center items-center">
+            <a 
+              href="https://apps.apple.com/gb/app/myrror-myrror/id6742346715"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block h-[40px] hover:opacity-80 transition-opacity duration-200"
+              style={{ minWidth: '120px' }}
+            >
+              <img 
+                src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us"
+                alt="Download on the App Store"
+                className="h-full w-auto"
+                style={{ minHeight: '40px' }}
+              />
+            </a>
           </div>
         </div>
       </div>
